@@ -1,0 +1,86 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build directories
+bin/
+dist/
+build/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Vendor (uncomment if not committing vendor)
+# vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Air hot reload
+.air.toml
+tmp/
+
+# Delve debugger
+__debug_bin
+
+# Generated docs
+docs/swagger.json
+docs/swagger.yaml
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-data/
+
+# Test artifacts
+test-results/
+junit.xml
+
+# Local config overrides
+config.local.yaml
+config.local.yml
+config.local.json
+
+# Certificates & secrets
+*.pem
+*.key
+*.crt
+secrets/
